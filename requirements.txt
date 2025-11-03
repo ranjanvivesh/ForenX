@@ -1,0 +1,22 @@
+# UFDR Analysis Tool - Required Packages
+# These are all the libraries (pre-written code) we need
+
+# Streamlit - Creates the web interface
+streamlit>=1.29.0
+
+# LangChain - Helps work with AI models
+langchain>=0.1.0
+langchain-community>=0.0.10
+
+# Ollama - Connects to the AI model running on your computer
+ollama>=0.1.6
+
+# Python-dotenv - Manages configuration settings
+python-dotenv>=1.0.0
+
+# JSON handling (built into Python, but listing for reference)
+# json - Already included in Python standard library
+
+# Additional helpful packages
+pandas>=2.2.0         # For organizing data in tables (updated for Python 3.14 compatibility)
+jsonschema>=4.20.0    # For validating JSON structure

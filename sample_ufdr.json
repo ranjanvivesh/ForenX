@@ -1,0 +1,423 @@
+{
+  "device_info": {
+    "manufacturer": "Samsung",
+    "model": "Galaxy S21",
+    "os": "Android",
+    "os_version": "12.0",
+    "imei": "356789012345678",
+    "serial_number": "RF8N123ABC",
+    "phone_number": "+1-555-0123"
+  },
+  "extraction_info": {
+    "extraction_date": "2025-01-15T14:30:00Z",
+    "tool_used": "UFED Premium",
+    "tool_version": "7.5.2",
+    "extraction_type": "Full File System",
+    "examiner_name": "John Smith",
+    "case_number": "CASE-2025-00123"
+  },
+  "call_logs": [
+    {
+      "id": "call_001",
+      "type": "outgoing",
+      "number": "+1-555-0198",
+      "contact_name": "Alice Johnson",
+      "timestamp": "2025-01-10T09:15:32Z",
+      "duration_seconds": 345,
+      "call_status": "answered"
+    },
+    {
+      "id": "call_002",
+      "type": "incoming",
+      "number": "+1-555-0167",
+      "contact_name": "Bob Williams",
+      "timestamp": "2025-01-10T11:22:15Z",
+      "duration_seconds": 120,
+      "call_status": "answered"
+    },
+    {
+      "id": "call_003",
+      "type": "missed",
+      "number": "+1-555-0134",
+      "contact_name": "Unknown",
+      "timestamp": "2025-01-10T14:05:00Z",
+      "duration_seconds": 0,
+      "call_status": "missed"
+    },
+    {
+      "id": "call_004",
+      "type": "outgoing",
+      "number": "+1-555-0198",
+      "contact_name": "Alice Johnson",
+      "timestamp": "2025-01-11T08:30:21Z",
+      "duration_seconds": 567,
+      "call_status": "answered"
+    },
+    {
+      "id": "call_005",
+      "type": "incoming",
+      "number": "+1-555-0145",
+      "contact_name": "Carol Davis",
+      "timestamp": "2025-01-11T16:45:10Z",
+      "duration_seconds": 234,
+      "call_status": "answered"
+    },
+    {
+      "id": "call_006",
+      "type": "outgoing",
+      "number": "+1-555-0156",
+      "contact_name": "David Miller",
+      "timestamp": "2025-01-12T10:15:30Z",
+      "duration_seconds": 890,
+      "call_status": "answered"
+    },
+    {
+      "id": "call_007",
+      "type": "incoming",
+      "number": "+1-555-0167",
+      "contact_name": "Bob Williams",
+      "timestamp": "2025-01-12T19:20:45Z",
+      "duration_seconds": 456,
+      "call_status": "answered"
+    },
+    {
+      "id": "call_008",
+      "type": "missed",
+      "number": "+1-555-0178",
+      "contact_name": "Unknown Caller",
+      "timestamp": "2025-01-13T07:30:00Z",
+      "duration_seconds": 0,
+      "call_status": "missed"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_001",
+      "app": "SMS",
+      "type": "sent",
+      "number": "+1-555-0198",
+      "contact_name": "Alice Johnson",
+      "content": "Hey Alice, are we still meeting at the cafe tomorrow?",
+      "timestamp": "2025-01-10T12:30:00Z"
+    },
+    {
+      "id": "msg_002",
+      "app": "SMS",
+      "type": "received",
+      "number": "+1-555-0198",
+      "contact_name": "Alice Johnson",
+      "content": "Yes! See you at 3 PM.",
+      "timestamp": "2025-01-10T12:35:00Z"
+    },
+    {
+      "id": "msg_003",
+      "app": "WhatsApp",
+      "type": "sent",
+      "number": "+1-555-0167",
+      "contact_name": "Bob Williams",
+      "content": "Can you send me the document we discussed?",
+      "timestamp": "2025-01-11T09:15:00Z"
+    },
+    {
+      "id": "msg_004",
+      "app": "WhatsApp",
+      "type": "received",
+      "number": "+1-555-0167",
+      "contact_name": "Bob Williams",
+      "content": "Sure, sending it now.",
+      "timestamp": "2025-01-11T09:20:00Z",
+      "attachments": [
+        {
+          "type": "document",
+          "filename": "report_2025.pdf",
+          "size_bytes": 2457600
+        }
+      ]
+    },
+    {
+      "id": "msg_005",
+      "app": "WhatsApp",
+      "type": "sent",
+      "number": "+1-555-0145",
+      "contact_name": "Carol Davis",
+      "content": "Thanks for your help yesterday!",
+      "timestamp": "2025-01-11T18:00:00Z"
+    },
+    {
+      "id": "msg_006",
+      "app": "Telegram",
+      "type": "received",
+      "number": "+1-555-0156",
+      "contact_name": "David Miller",
+      "content": "Check out this photo from the event",
+      "timestamp": "2025-01-12T14:30:00Z",
+      "attachments": [
+        {
+          "type": "image",
+          "filename": "IMG_20250112_143000.jpg",
+          "size_bytes": 3145728
+        }
+      ]
+    },
+    {
+      "id": "msg_007",
+      "app": "SMS",
+      "type": "received",
+      "number": "+1-555-0134",
+      "contact_name": "Unknown",
+      "content": "Your package has been delivered",
+      "timestamp": "2025-01-13T11:00:00Z"
+    },
+    {
+      "id": "msg_008",
+      "app": "WhatsApp",
+      "type": "sent",
+      "number": "+1-555-0198",
+      "contact_name": "Alice Johnson",
+      "content": "Meeting was great! Let's do it again next week.",
+      "timestamp": "2025-01-13T16:30:00Z"
+    },
+    {
+      "id": "msg_009",
+      "app": "WhatsApp",
+      "type": "group_message",
+      "group_name": "Project Team",
+      "sender": "Bob Williams",
+      "content": "Everyone ready for tomorrow's presentation?",
+      "timestamp": "2025-01-14T10:00:00Z"
+    },
+    {
+      "id": "msg_010",
+      "app": "WhatsApp",
+      "type": "group_message",
+      "group_name": "Project Team",
+      "sender": "Device Owner",
+      "content": "Yes, I've prepared the slides.",
+      "timestamp": "2025-01-14T10:05:00Z"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "contact_001",
+      "name": "Alice Johnson",
+      "phone_numbers": ["+1-555-0198"],
+      "email": "alice.johnson@email.com",
+      "last_contacted": "2025-01-13T16:30:00Z"
+    },
+    {
+      "id": "contact_002",
+      "name": "Bob Williams",
+      "phone_numbers": ["+1-555-0167"],
+      "email": "bob.williams@email.com",
+      "last_contacted": "2025-01-12T19:20:45Z"
+    },
+    {
+      "id": "contact_003",
+      "name": "Carol Davis",
+      "phone_numbers": ["+1-555-0145"],
+      "email": "carol.davis@email.com",
+      "last_contacted": "2025-01-11T18:00:00Z"
+    },
+    {
+      "id": "contact_004",
+      "name": "David Miller",
+      "phone_numbers": ["+1-555-0156", "+1-555-0157"],
+      "email": "david.miller@email.com",
+      "last_contacted": "2025-01-12T14:30:00Z"
+    },
+    {
+      "id": "contact_005",
+      "name": "Emma Thompson",
+      "phone_numbers": ["+1-555-0189"],
+      "email": "emma.thompson@email.com",
+      "last_contacted": "2025-01-08T12:00:00Z"
+    }
+  ],
+  "media": [
+    {
+      "id": "media_001",
+      "type": "image",
+      "filename": "IMG_20250110_120000.jpg",
+      "path": "/DCIM/Camera/IMG_20250110_120000.jpg",
+      "size_bytes": 4194304,
+      "created_date": "2025-01-10T12:00:00Z",
+      "modified_date": "2025-01-10T12:00:00Z",
+      "resolution": "4032x3024",
+      "gps_location": {
+        "latitude": 37.7749,
+        "longitude": -122.4194,
+        "location_name": "San Francisco, CA"
+      }
+    },
+    {
+      "id": "media_002",
+      "type": "image",
+      "filename": "IMG_20250111_143000.jpg",
+      "path": "/DCIM/Camera/IMG_20250111_143000.jpg",
+      "size_bytes": 3932160,
+      "created_date": "2025-01-11T14:30:00Z",
+      "modified_date": "2025-01-11T14:30:00Z",
+      "resolution": "4032x3024"
+    },
+    {
+      "id": "media_003",
+      "type": "video",
+      "filename": "VID_20250112_100000.mp4",
+      "path": "/DCIM/Camera/VID_20250112_100000.mp4",
+      "size_bytes": 52428800,
+      "created_date": "2025-01-12T10:00:00Z",
+      "modified_date": "2025-01-12T10:00:00Z",
+      "duration_seconds": 45,
+      "resolution": "1920x1080"
+    },
+    {
+      "id": "media_004",
+      "type": "image",
+      "filename": "Screenshot_20250113.png",
+      "path": "/Pictures/Screenshots/Screenshot_20250113.png",
+      "size_bytes": 1048576,
+      "created_date": "2025-01-13T09:15:00Z",
+      "modified_date": "2025-01-13T09:15:00Z",
+      "resolution": "1080x2400"
+    },
+    {
+      "id": "media_005",
+      "type": "image",
+      "filename": "WhatsApp_Image_2025_01_12.jpg",
+      "path": "/WhatsApp/Media/WhatsApp Images/WhatsApp_Image_2025_01_12.jpg",
+      "size_bytes": 2097152,
+      "created_date": "2025-01-12T14:30:00Z",
+      "modified_date": "2025-01-12T14:30:00Z",
+      "resolution": "2048x1536",
+      "source_app": "WhatsApp"
+    },
+    {
+      "id": "media_006",
+      "type": "audio",
+      "filename": "voice_note_20250111.opus",
+      "path": "/WhatsApp/Media/WhatsApp Voice Notes/voice_note_20250111.opus",
+      "size_bytes": 524288,
+      "created_date": "2025-01-11T15:00:00Z",
+      "modified_date": "2025-01-11T15:00:00Z",
+      "duration_seconds": 30,
+      "source_app": "WhatsApp"
+    }
+  ],
+  "installed_apps": [
+    {
+      "id": "app_001",
+      "name": "WhatsApp",
+      "package_name": "com.whatsapp",
+      "version": "2.24.1.78",
+      "install_date": "2024-06-15T10:00:00Z",
+      "last_used": "2025-01-14T10:05:00Z"
+    },
+    {
+      "id": "app_002",
+      "name": "Telegram",
+      "package_name": "org.telegram.messenger",
+      "version": "10.5.2",
+      "install_date": "2024-07-20T14:00:00Z",
+      "last_used": "2025-01-12T14:30:00Z"
+    },
+    {
+      "id": "app_003",
+      "name": "Instagram",
+      "package_name": "com.instagram.android",
+      "version": "315.0.0.35.115",
+      "install_date": "2024-05-10T09:00:00Z",
+      "last_used": "2025-01-14T08:00:00Z"
+    },
+    {
+      "id": "app_004",
+      "name": "Chrome",
+      "package_name": "com.android.chrome",
+      "version": "120.0.6099.230",
+      "install_date": "2024-03-01T12:00:00Z",
+      "last_used": "2025-01-14T11:30:00Z"
+    },
+    {
+      "id": "app_005",
+      "name": "Gmail",
+      "package_name": "com.google.android.gm",
+      "version": "2024.01.14.606598389",
+      "install_date": "2024-03-01T12:00:00Z",
+      "last_used": "2025-01-14T09:00:00Z"
+    }
+  ],
+  "location_history": [
+    {
+      "id": "loc_001",
+      "timestamp": "2025-01-10T09:00:00Z",
+      "latitude": 37.7749,
+      "longitude": -122.4194,
+      "accuracy_meters": 10,
+      "altitude_meters": 15,
+      "location_name": "San Francisco, CA",
+      "source": "GPS"
+    },
+    {
+      "id": "loc_002",
+      "timestamp": "2025-01-10T12:30:00Z",
+      "latitude": 37.8044,
+      "longitude": -122.2712,
+      "accuracy_meters": 25,
+      "altitude_meters": 5,
+      "location_name": "Oakland, CA",
+      "source": "Network"
+    },
+    {
+      "id": "loc_003",
+      "timestamp": "2025-01-11T08:15:00Z",
+      "latitude": 37.3382,
+      "longitude": -121.8863,
+      "accuracy_meters": 15,
+      "altitude_meters": 20,
+      "location_name": "San Jose, CA",
+      "source": "GPS"
+    },
+    {
+      "id": "loc_004",
+      "timestamp": "2025-01-11T14:45:00Z",
+      "latitude": 37.7749,
+      "longitude": -122.4194,
+      "accuracy_meters": 12,
+      "altitude_meters": 15,
+      "location_name": "San Francisco, CA",
+      "source": "GPS"
+    },
+    {
+      "id": "loc_005",
+      "timestamp": "2025-01-12T10:30:00Z",
+      "latitude": 37.8716,
+      "longitude": -122.2727,
+      "accuracy_meters": 20,
+      "altitude_meters": 8,
+      "location_name": "Berkeley, CA",
+      "source": "WiFi"
+    }
+  ],
+  "browser_history": [
+    {
+      "id": "history_001",
+      "url": "https://www.example-news.com/article/12345",
+      "title": "Breaking News: Technology Advances",
+      "visit_count": 1,
+      "last_visit": "2025-01-14T08:30:00Z"
+    },
+    {
+      "id": "history_002",
+      "url": "https://www.shopping-site.com/products/electronics",
+      "title": "Electronics - Online Shopping",
+      "visit_count": 3,
+      "last_visit": "2025-01-13T20:15:00Z"
+    },
+    {
+      "id": "history_003",
+      "url": "https://www.email-provider.com",
+      "title": "Email Login",
+      "visit_count": 15,
+      "last_visit": "2025-01-14T09:00:00Z"
+    }
+  ]
+}
